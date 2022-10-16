@@ -34,28 +34,29 @@ A quick way to tell if you have stacking direction correct, is to place both dry
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling003.jpg)
 
 ## Glue Layers
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling004.jpg)
+![JBWeld and Clamps](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling004.jpg)
 
 Once you have a good understanding of the stack order / direction of your horseshoes (again very important, you can mess that up!!) lets mix up some two part JBWeld. 
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling005.jpg)
+![JBWeld Mixing](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling005.jpg)
 
-Using the cardboard that was shipped with your package, laying a horseshoe down so layer 1 is on top, remove all other layers except bottom layer and dip your steel pins into some JBWeld / drop them in to your pin holes. 
+Using the cardboard that was shipped with your package, laying a horseshoe down so layer 1 is on top, remove all other layers except bottom layer and dip your steel pins into some JBWeld / drop them in to your pin holes.
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling006.jpg)
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling007.jpg)
+![Pin Holes](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/solaris-pin-holes.jpg)
+![Dipping Pins into JBWeld](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling006.jpg)
+![Dropping Pins into first layer](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling007.jpg)
 
 Next with a brush, dab current layer with a bit of JBWeld around the large surface areas. 
 Don't over do it as we want to avoid oozing or added thickness between layers.
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling009.jpg)
+![Applying JBWeld](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling009.jpg)
 
 Next, drop layer 2 onto layer 1, repeat brushing with JBWeld on this layer and proceed onto remaining layers.
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling008.jpg)
+![Applying JBWeld](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling008.jpg)
 
 Once done, clamp the layers together with your pins in place and flush on bottom and top layers. Let dry for 24 hours.
 PLEASE be very careful if using c-clamps to not scar the top layer by over tightening.
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling010.jpg)
+![Clamp and Dry Layers](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling010.jpg)
 
 If while clamping you see oozing, don't panic and simply wipe it off with a paper towel as good as possible, we simply want to avoid dried ooze, but even then can be cut away, just is a headache.
 
@@ -65,24 +66,24 @@ Once dried you will need to fill the layer lines using a auto Bondo putty (possi
 
 Start by using a 3M sanding pad and scratch up the outer faces of the horseshoes / inner walls of greeble pockets. Once scratched up a bit, using a rag or paper towels, soak some acetone and wipe down the surfaces well until you see no more black residue (oxidized layer) being removed.
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling011.jpg)
+![Acetone can](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling011.jpg)
 
 Once cleaned with acetone (its important to clean don't skip), begin mixing up some Bondo and applying it to the layer lines with a small and medium putty knife. 
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling012.jpg)
+![Bondo Putty](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling012.jpg)
 
 Please note, if you have never worked with Bondo it is a super fast acting two part mix, so once mixed you got a good two or three mins before its too stiff to apply easily. So in the context of the quick applying cure time, don't mix up a lot all at once but instead do micro mixes so you don't feel rushed. 
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling013.jpg)
+![Bondo Putty Drying](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling013.jpg)
 
 Lastly, if you are not experiencing a quick cure time with your Bondo, you are not mixing enough cure into it and will take forever to final dry. Let finial dry for 24 hours before sanding.
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling014.jpg)
+![Bondo Putty Drying](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling014.jpg)
 
 Next, having waited 24 hours for Bondo to fully cure begin using some sanding sticks to sanding down the Bondo on all these faces until you have a smooth finish. I personally have never had an instance where after the first application of Bondo / sanding did I not have to apply a few more filler patches, so be aware the filler / sanding process here can be a little time consuming but worth it.
 
 Last step is to mask of our staggering inner faces before we apply primer.
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling015.jpg)
+![Masking off staggered layers](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling015.jpg)
 
 ## Primer & Finish
 
@@ -90,7 +91,7 @@ Once you are happy with your sanding job of the Bondo and filling in layer faces
 
 Great, next being to apply your zinc or self etching primer as a very light coat. We will want two coats of this primer ultimately, however if after the first coat (having finished drying) you see imperfections in the bondo faces, its ok now to apply more Bondo and sand it up to perfection. Sometimes its impossible to see imperfections in the Bondo faces until after the first layer of primer, so don't think is just you or you are impatient, just the process.
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling016.jpg)
+![Primer sanding](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling016.jpg)
 
 Finally, after your second coat of primer has been applied and dried you will want to smooth the primer a bit with some 400 grit (or higher) sandpaper until all faces feel smooth. Remove the masking, sand smooth, wipe down with wet paper towel or baby wipes, dry and mask the staggering inner faces a second time (to avoid over buildup which leads to peeling during unmasking). If while smoothing out the primer coats with sandpaper you re-expose some aluminum, its ok, no need for a another coat beyond two coats.
 
@@ -102,7 +103,7 @@ Second coat of white paint you can move into maintain a constant 6-8 inch distan
 
 Finally by the third coat you should be no longer be seeing under primer any longer while you continue to maintain that constant 6-8 inches distance, and once again apply a light even dusting over the whole part. Finally let the part dry for 24 hours or more; enamel paints take a long time to dry.
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling017.jpg)
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling018.jpg)
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling019.jpg)
+![Final satin white paint](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling017.jpg)
+![Final satin white paint](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling018.jpg)
+![Final satin white paint](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling019.jpg)
 
