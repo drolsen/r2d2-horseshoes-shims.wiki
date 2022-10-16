@@ -22,7 +22,7 @@ The order in which they stack is layer 1 (top hero layer facing  out at people) 
 
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling002.jpg)
 
-## Stacking Direction (VERY IMPORTANT!!)
+## Stacking Direction
 The direction in which you start stacking layers determines if a horseshow is left or right. 
 
 It is entirely possible to stack layer directions incorrectly and end up with two left or right horseshoes. Pay very close attention that on one of your horseshoe stacks, you have flipped each layer opposite to that of the other horseshoe. 
