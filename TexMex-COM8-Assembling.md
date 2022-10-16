@@ -42,9 +42,7 @@ Once you have a good understanding of the stack order / direction of your horses
 
 Using the cardboard that was shipped with your package, laying a horseshoe down so layer 1 is on top, remove all other layers except bottom layer and dip your steel pins into some JBWeld / drop them in to your pin holes. 
 
-![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/texcom-pin-holes.jpg)
-(pin hole locations)
-
+![Pin holes](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/texcom-pin-holes.jpg)
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling006.jpg)
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling007.jpg)
 
