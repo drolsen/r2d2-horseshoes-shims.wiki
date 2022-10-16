@@ -1,4 +1,4 @@
-## BOM For Horseshoe assembling:
+## Assembly BOM
 
 - [JBWeld (red brand, not yellow brand)](https://www.homedepot.com/p/J-B-Weld-Two-1-oz-Twin-Tube-Cold-Weld-8265-s/100189012)
 - [Steel Pins](https://www.mcmaster.com/91595A126/)
