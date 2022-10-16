@@ -1,4 +1,4 @@
-BOM For Horseshoe assembling:
+## BOM For Horseshoe assembling:
 
 - [JBWeld (red brand, not yellow brand)](https://www.homedepot.com/p/J-B-Weld-Two-1-oz-Twin-Tube-Cold-Weld-8265-s/100189012)
 - [Steel Pins](https://www.mcmaster.com/91595A126/)
@@ -10,19 +10,19 @@ BOM For Horseshoe assembling:
 - [Enamel Satin White Paint](https://www.homedepot.com/p/Rust-Oleum-Stops-Rust-12-oz-Protective-Enamel-Satin-White-Spray-Paint-7791830/202056393)
 - Sand paper ([220](https://www.homedepot.com/p/3M-Pro-Grade-Precision-9-in-x-11-in-220-Grit-Fine-Faster-Sanding-Sheets-4-Sheets-Pack-26220PGP-4/313353731) and [400](https://www.homedepot.com/p/3M-Pro-Grade-Precision-3-2-3-in-x-9-in-400-Grit-X-Fine-Faster-Sanding-Sheets-6-Sheets-Pack-127400PGP-6/313353718?ITC=AUC-165942-23-12140) grit).
 
-## Step One Dry Fit:
+## Dry Fit:
 
 When removing the parts from shipped sealed package, ensure that you use a razor blade and take care not to bend any parts. 
 Once parts are free from packaging, its best you get very familiar with both the stacking order and stacking direction for left and right horseshoes. 
 
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling001.jpg)
 
-### Stacking Order
+## Stacking Order
 The order in which they stack is layer 1 (top hero layer facing  out at people) - layer 7 (bottom mounting to shim layer), and each layer alternates size to stagger the inner face of the complete horseshoe. Each horse shoe is made of up 4 larger layers and 3 smaller layers.
 
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling002.jpg)
 
-### Stacking Direction (VERY IMPORTANT!!)
+## Stacking Direction (VERY IMPORTANT!!)
 The direction in which you start stacking layers determines if a horseshow is left or right. 
 
 It is entirely possible to stack layer directions incorrectly and end up with two left or right horseshoes. Pay very close attention that on one of your horseshoe stacks, you have flipped each layer opposite to that of the other horseshoe. 
@@ -31,7 +31,7 @@ A quick way to tell if you have stacking direction correct, is to place both dry
 
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling003.jpg)
 
-### Step Two JBWeld Layers
+## Glue Layers
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling004.jpg)
 
 Once you have a good understanding of the stack order / direction of your horseshoes (again very important, you can mess that up!!) lets mix up some two part JBWeld. 
@@ -57,7 +57,7 @@ PLEASE be very careful if using c-clamps to not scar the top layer by over tight
 
 If while clamping you see oozing, don't panic and simply wipe it off with a paper towel as good as possible, we simply want to avoid dried ooze, but even then can be cut away, just is a headache.
 
-### Step Three Layer Cosmetic
+## Layer Cosmetic
 
 Once dried you will need to fill the layer lines using a auto Bondo putty (possible alternative methods, but for this guide we will use Bondo). 
 
@@ -82,7 +82,7 @@ Next, having waited 24 hours for Bondo to fully cure begin using some sanding st
 Last step is to mask of our staggering inner faces before we apply primer.
 ![Dry Fitting](https://github.com/drolsen/r2d2-horseshoes-shims/blob/master/resources/images/assembling015.jpg)
 
-### Primer & Finish
+## Primer & Finish
 
 Once you are happy with your sanding job of the Bondo and filling in layer faces of shoes, masked off your inner staggering layers, go ahead and scotch bright up any remaining exposed aluminum surfaces of the horse shoes and again wipe down with acetone. Try to avoid wiping the bondo as prolonged exposure to the acetone will make Bondo go soft again.
 
