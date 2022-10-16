@@ -5,7 +5,7 @@ BOM For Horseshoe assembling:
 - [C-Clamps or Equivalent ](https://www.homedepot.com/p/WEN-Heavy-Duty-Cast-Iron-C-Clamps-with-2-in-Jaw-Opening-and-1-2-in-Throat-Set-4-Pack-CLC212/315962052)
 - [Bondo Putty](https://www.homedepot.com/p/3M-Bondo-Home-Solutions-1-qt-All-Purpose-Putty-20052/202077805)
 - [All Purpose Cleaning Acetone](https://www.homedepot.com/p/Klean-Strip-1-qt-Acetone-QAC18/100144922)
-- [Zinc Chromate Primer](https://www.amazon.com/dp/B00ZSY2P3I) or [https://www.homedepot.com/p/Rust-Oleum-Automotive-11-oz-Gray-Filler-Primer-Spray-249279/202097276](Self Etching Primer)
+- [Zinc Chromate Primer](https://www.amazon.com/dp/B00ZSY2P3I) or [Self Etching Primer](https://www.homedepot.com/p/Rust-Oleum-Automotive-11-oz-Gray-Filler-Primer-Spray-249279/202097276)
 - [Enamel Satin White Paint](https://www.homedepot.com/p/Rust-Oleum-Stops-Rust-12-oz-Protective-Enamel-Satin-White-Spray-Paint-7791830/202056393)
 - Sand paper ([220](https://www.homedepot.com/p/3M-Pro-Grade-Precision-9-in-x-11-in-220-Grit-Fine-Faster-Sanding-Sheets-4-Sheets-Pack-26220PGP-4/313353731) and [400](https://www.homedepot.com/p/3M-Pro-Grade-Precision-3-2-3-in-x-9-in-400-Grit-X-Fine-Faster-Sanding-Sheets-6-Sheets-Pack-127400PGP-6/313353718?ITC=AUC-165942-23-12140) grit).
 
