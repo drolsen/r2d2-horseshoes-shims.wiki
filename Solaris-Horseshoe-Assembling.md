@@ -1,6 +1,8 @@
 ## Assembly BOM
 
 - [JBWeld (red brand, not yellow brand)](https://www.homedepot.com/p/J-B-Weld-Two-1-oz-Twin-Tube-Cold-Weld-8265-s/100189012)
+- [M3 0.5 Pitch Tap](https://www.amazon.com/OSOF-Adjustable-T-Handle-Ratchet-T-shaped/dp/B077HTXVR1)
+- [M3 Mounting Screws with 6mm head](https://www.mcmaster.com/92000A122/)
 - [Steel Pins](https://www.mcmaster.com/91595A126/)
 - [C-Clamps or Equivalent ](https://www.homedepot.com/p/WEN-Heavy-Duty-Cast-Iron-C-Clamps-with-2-in-Jaw-Opening-and-1-2-in-Throat-Set-4-Pack-CLC212/315962052)
 - [Bondo Putty](https://www.homedepot.com/p/3M-Bondo-Home-Solutions-1-qt-All-Purpose-Putty-20052/202077805)
